@@ -1,4 +1,5 @@
 from flask import Blueprint
 
 
-answer = Blueprint("answer", __name__)
+answer_blueprint = Blueprint("answer", __name__)
+answer = answer_blueprint
