@@ -10,3 +10,7 @@ jobs:
 
     - name: Lint with Ruff
       uses: chartboost/ruff-action@v1
+      with:
+        # ruff-action installs the newest ruff (0.17.x, which reports hundreds of new findings on this code); use the ruff
+        # release that was current at the code's date (2025-11-03T23:12Z)
+        version: "0.14.3"
